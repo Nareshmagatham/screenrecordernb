@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Screen Recorder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h1 class="logo">Online Screen Recorder</h1>
+    <div class="nav-actions">
+      <button id="screenBtn">Screen Recorder</button>
+      <button id="cameraBtn">Camera Recorder</button>
+    </div>
+  </nav>
+
+  <main class="recorder">
+    <video id="preview" autoplay playsinline muted></video>
+    <div class="controls">
+      <button id="startBtn">Start Recording</button>
+      <button id="stopBtn" disabled>Stop Recording</button>
+      <a id="downloadBtn" href="#" download="recording.webm" hidden>Download Recording</a>
+    </div>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
